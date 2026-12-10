@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Crosscheck: press volume three times to fact-check your screen</title>
-<meta name="description" content="Crosscheck is a sideloaded Android app. Press a volume key three times in any app and it cross-checks what is on screen with Google Gemini and live search.">
+<title>Crosscheck: share a screenshot to fact-check it</title>
+<meta name="description" content="Crosscheck is a sideloaded Android app. Take a screenshot, share it to Crosscheck, and it cross-checks what is on screen with Google Gemini and live search.">
 <meta name="color-scheme" content="light dark">
-<meta property="og:title" content="Crosscheck: press volume three times to fact-check your screen">
-<meta property="og:description" content="Press a volume key three times in any Android app and get a quick cross-check of what you're reading.">
+<meta property="og:title" content="Crosscheck: share a screenshot to fact-check it">
+<meta property="og:description" content="Share a screenshot from any Android app and get a quick cross-check of what you're reading.">
 <meta property="og:type" content="website">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/dm-sans-latin-var.woff2" as="font" type="font/woff2" crossorigin>
@@ -21,6 +21,7 @@
   <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
   <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.5 1.5M17.5 17.5L19 19M19 5l-1.5 1.5M6.5 17.5L5 19"/></symbol>
   <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></symbol>
+  <symbol id="i-share2" viewBox="0 0 24 24"><path d="M12 15V4m0 0L8 8m4-4l4 4"/><path d="M5 12v7h14v-7"/></symbol>
   <symbol id="i-vol" viewBox="0 0 24 24"><path d="M4 10v4h4l5 4V6L8 10z"/><path d="M16.5 9a4 4 0 0 1 0 6"/></symbol>
   <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
   <symbol id="i-phone" viewBox="0 0 24 24"><rect x="7" y="2.5" width="10" height="19" rx="2.5"/><path d="M11 18.5h2"/></symbol>
@@ -48,15 +49,15 @@
   <div class="hero-grid">
   <div class="hero-copy">
     <span class="badge"><svg class="i"><use href="#i-phone"/></svg>Android app</span>
-    <h1>Press volume three times. Know if it's true.</h1>
-    <p class="lede">See something questionable in any app? Press a volume key three times. Crosscheck reads what's on your screen and checks it with Google Gemini and live search, right where you are.</p>
+    <h1>Screenshot it. Share it. Know if it's true.</h1>
+    <p class="lede">See something questionable in any app? Take a screenshot, tap Share and choose Crosscheck. It reads the screenshot and checks it with Google Gemini and live search.</p>
     <div class="hero-cta">
       <a class="btn btn-accent btn-lg" href="https://github.com/NightMare8587/crosscheck-site/releases/latest/download/Crosscheck.apk">Download APK</a>
       <a class="btn btn-light btn-lg" href="#how">How it works</a>
     </div>
     <ul class="trust">
       <li><svg class="i"><use href="#i-check"/></svg>Free</li>
-      <li><svg class="i"><use href="#i-check"/></svg>Works in any app</li>
+      <li><svg class="i"><use href="#i-check"/></svg>Works with any app</li>
       <li><svg class="i"><use href="#i-check"/></svg>No account</li>
     </ul>
   </div>
@@ -71,7 +72,6 @@
           <div>Only a few central streets are closed to cars on weekends. There is no citywide ban.</div>
           <div class="src">Source: city council notice</div>
         </div>
-        <div class="keys" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div>
       </div>
     </div>
     <p class="stage-cap">Illustration of a result</p>
@@ -79,19 +79,19 @@
   </div>
 
   <div class="minis">
-    <article class="mini"><div class="dot"><svg class="i"><use href="#i-vol"/></svg></div><h3>Three presses</h3><p>Press a volume key three times in any app. No screenshot to take, no app to switch to.</p></article>
+    <article class="mini"><div class="dot"><svg class="i"><use href="#i-phone"/></svg></div><h3>Screenshot and share</h3><p>Use the screenshot you already know. Tap Share and pick Crosscheck. Text shared from any app works too.</p></article>
     <article class="mini"><div class="dot"><svg class="i"><use href="#i-search"/></svg></div><h3>Live search</h3><p>Gemini checks the claim against current web results and shows its sources.</p></article>
-    <article class="mini"><div class="dot"><svg class="i"><use href="#i-shield"/></svg></div><h3>Only when you ask</h3><p>It reads your screen only at the moment you press. It never watches in the background.</p></article>
+    <article class="mini"><div class="dot"><svg class="i"><use href="#i-shield"/></svg></div><h3>Only what you share</h3><p>Crosscheck never reads your screen in the background. It sees only what you send it.</p></article>
   </div>
 </section>
 
 <section id="how">
   <p class="eyebrow">How it works</p>
-  <h2>Press, check, read</h2>
+  <h2>Share, check, read</h2>
   <p class="sub">The whole thing takes a few seconds and happens on top of the app you're already in.</p>
   <div class="steps">
-    <div class="step"><div class="dot"><svg class="i"><use href="#i-vol"/></svg></div><h3>Press volume three times</h3><p>Quickly press either volume key three times while the content is on screen.</p></div>
-    <div class="step"><div class="dot"><svg class="i"><use href="#i-search"/></svg></div><h3>Crosscheck looks it up</h3><p>It sends a screenshot and the visible text to Gemini, which searches the web for the main claims.</p></div>
+    <div class="step"><div class="dot"><svg class="i"><use href="#i-vol"/></svg></div><h3>Screenshot and share</h3><p>Take a screenshot of what you want checked, tap Share, and choose Crosscheck.</p></div>
+    <div class="step"><div class="dot"><svg class="i"><use href="#i-search"/></svg></div><h3>Crosscheck looks it up</h3><p>It sends the screenshot to Gemini, which searches the web for the main claims.</p></div>
     <div class="step"><div class="dot"><svg class="i"><use href="#i-check2"/></svg></div><h3>Read the verdict</h3><p>You get true, false, misleading or unverified, a short explanation and the sources it used.</p></div>
   </div>
   <div class="note"><strong>It can be wrong.</strong> Crosscheck is a quick second opinion, not a ruling. For anything important, open the sources and read them yourself.</div>
@@ -100,11 +100,11 @@
 <section id="install">
   <p class="eyebrow">Install</p>
   <h2>Installed from this site, not the Play Store</h2>
-  <p class="sub">Crosscheck is sideloaded, so Android asks for a few permissions first. Needs Android 11 or newer.</p>
+  <p class="sub">Crosscheck is sideloaded, so Android asks before installing it. Needs Android 7 or newer.</p>
   <div class="steps">
     <div class="step"><div class="dot"><svg class="i"><use href="#i-down"/></svg></div><h3>1. Download the APK</h3><p>Open the signed file and allow installs from your browser when Android asks.</p></div>
-    <div class="step"><div class="dot"><svg class="i"><use href="#i-shield"/></svg></div><h3>2. Allow restricted settings</h3><p>On Android 13 and newer, open App info, tap the three dots and choose Allow restricted settings.</p></div>
-    <div class="step"><div class="dot"><svg class="i"><use href="#i-vol"/></svg></div><h3>3. Turn on Crosscheck</h3><p>In Accessibility settings, enable Crosscheck. This is what lets it notice the three presses and read the screen when you ask.</p></div>
+    <div class="step"><div class="dot"><svg class="i"><use href="#i-shield"/></svg></div><h3>2. Continue past Play Protect</h3><p>If Play Protect warns about an unknown app, tap More details, then Install anyway. Crosscheck asks for no special access.</p></div>
+    <div class="step"><div class="dot"><svg class="i"><use href="#i-share2"/></svg></div><h3>3. Share a screenshot</h3><p>Take a screenshot, tap Share and pick Crosscheck. No setup or permissions needed.</p></div>
   </div>
 </section>
 
@@ -112,11 +112,11 @@
   <p class="eyebrow">FAQ</p>
   <h2>Questions</h2>
   <div class="faq" style="margin-top:32px">
-    <details><summary>What does it send, and when?</summary><p>Only when you press the volume key three times: a screenshot and the visible text go to the Crosscheck server and on to Google Gemini. Nothing is read or sent at any other time.</p></details>
-    <details><summary>Why does it need an accessibility permission?</summary><p>Accessibility is how Android lets an app notice a volume-key pattern and read the screen. Crosscheck uses it for exactly that and nothing else.</p></details>
-    <details><summary>Why isn't it on the Play Store?</summary><p>Google Play restricts apps that read other apps' screens through accessibility. Crosscheck is installed directly from this site instead.</p></details>
+    <details><summary>What does it send, and when?</summary><p>Only what you share: the screenshot or text goes to the Crosscheck server and on to Google Gemini. Nothing is read or sent at any other time.</p></details>
+    <details><summary>What permissions does it need?</summary><p>Only internet access. Crosscheck does not use Accessibility and cannot read your screen. You share a screenshot yourself.</p></details>
+    <details><summary>Why isn't it on the Play Store?</summary><p>It is installed directly from this site for now.</p></details>
     <details><summary>Does it need an account?</summary><p>No account. Requests are rate-limited so the service stays available for everyone.</p></details>
-    <details><summary>What about apps that block screenshots?</summary><p>Some apps, such as banking apps, block screenshots. There Crosscheck can only use the text Android exposes, so results may be thinner.</p></details>
+    <details><summary>What about apps that block screenshots?</summary><p>Some apps, such as banking apps, don't allow screenshots at all. Select and share the text instead.</p></details>
     <details><summary>Does it work on iPhone?</summary><p>No. Crosscheck is Android only.</p></details>
   </div>
 </section>
@@ -125,7 +125,7 @@
   <div class="foot-top">
     <div>
       <a class="logo" href="#top"><span class="logo-mark"><svg class="i"><use href="#i-check2"/></svg></span>Crosscheck</a>
-      <p>Press volume three times to cross-check what's on your screen.</p>
+      <p>Share a screenshot to cross-check what's on your screen.</p>
     </div>
   </div>
   <div class="foot-base">© Crosscheck. Part of <a href="https://pulkit.club">pulkit.club</a>.</div>
