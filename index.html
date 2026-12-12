@@ -63,14 +63,18 @@
   </div>
 
   <div class="stage">
-    <div class="phone" role="img" aria-label="A phone showing a social post with a Crosscheck result card on top that says the claim is misleading and lists a source">
-      <div class="phone-screen">
+    <div class="phone" role="img" aria-label="A phone showing a social post with the Crosscheck result sheet over it: the claim is marked misleading, with a short explanation and a source">
+      <div class="phone-screen app-dim">
         <div class="post"><b>Breaking: city bans all cars from Monday</b>Share before it gets deleted!!</div>
-        <div class="result">
-          <div class="result-top"><span>Crosscheck</span><span>just now</span></div>
-          <span class="verdict">Misleading</span>
-          <div>Only a few central streets are closed to cars on weekends. There is no citywide ban.</div>
-          <div class="src">Source: city council notice</div>
+        <div class="sheet">
+          <div class="grab"></div>
+          <div class="sheet-brand"><i>&#10003;</i>Crosscheck</div>
+          <div class="sheet-claim">City bans all cars from Monday</div>
+          <div class="pill pill-mis"><i>!</i>Misleading</div>
+          <p class="sheet-sum">Only a few central streets are closed to cars on weekends. There is no citywide ban.</p>
+          <div class="sheet-lab">SOURCES</div>
+          <div class="sheet-src">council.example.gov<span>&#8599;</span></div>
+          <div class="sheet-btn">Done</div>
         </div>
       </div>
     </div>
@@ -82,6 +86,24 @@
     <article class="mini"><div class="dot"><svg class="i"><use href="#i-phone"/></svg></div><h3>Screenshot and share</h3><p>Use the screenshot you already know. Tap Share and pick Crosscheck. Text shared from any app works too.</p></article>
     <article class="mini"><div class="dot"><svg class="i"><use href="#i-search"/></svg></div><h3>Live search</h3><p>Gemini checks the claim against current web results and shows its sources.</p></article>
     <article class="mini"><div class="dot"><svg class="i"><use href="#i-shield"/></svg></div><h3>Only what you share</h3><p>Crosscheck never reads your screen in the background. It sees only what you send it.</p></article>
+  </div>
+</section>
+
+<section id="history">
+  <p class="eyebrow">History</p>
+  <h2>Everything you checked, kept on your phone</h2>
+  <p class="sub">Every result is saved in the app so you can open it again later. It stays on your phone, and you can delete one or clear it all.</p>
+  <div class="stage hist-stage">
+    <div class="phone">
+      <div class="phone-screen app-dim">
+        <div class="app-head"><i>&#10003;</i>Crosscheck</div>
+        <div class="hrow"><span class="hdot h-false">&#10005;</span><div><b>Humans only use 10 percent of their brains</b><em>False &middot; 2 hours ago</em></div></div>
+        <div class="hrow"><span class="hdot h-mis">!</span><div><b>City bans all cars from Monday</b><em>Misleading &middot; Yesterday</em></div></div>
+        <div class="hrow"><span class="hdot h-true">&#10003;</span><div><b>New metro line opens in March</b><em>True &middot; 2 days ago</em></div></div>
+        <div class="hrow"><span class="hdot h-unv">?</span><div><b>Celebrity quote about retirement</b><em>Unverified &middot; 3 days ago</em></div></div>
+      </div>
+    </div>
+    <p class="stage-cap">Illustration of the history screen</p>
   </div>
 </section>
 
@@ -112,6 +134,8 @@
   <p class="eyebrow">FAQ</p>
   <h2>Questions</h2>
   <div class="faq" style="margin-top:32px">
+    <details><summary>Is there a history of what I checked?</summary><p>Yes. Each result is saved in the app on your phone so you can open it again. Screenshots are never saved by Crosscheck, and you can delete one result or clear the whole list.</p></details>
+    <details><summary>Can it delete the screenshot afterwards?</summary><p>Yes, on Android 11 and newer. After a check, Crosscheck can ask Android to delete the screenshot you shared, and Android asks you to confirm. It works for screenshots from your gallery or screenshot preview, and you can turn it off in the app.</p></details>
     <details><summary>What does it send, and when?</summary><p>Only what you share: the screenshot or text goes to the Crosscheck server and on to Google Gemini. Nothing is read or sent at any other time.</p></details>
     <details><summary>What permissions does it need?</summary><p>Only internet access. Crosscheck does not use Accessibility and cannot read your screen. You share a screenshot yourself.</p></details>
     <details><summary>Why isn't it on the Play Store?</summary><p>It is installed directly from this site for now.</p></details>
